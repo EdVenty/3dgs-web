@@ -1,0 +1,51 @@
+[
+  {
+    "info": "WebGPU · perTile · gen-9",
+    "w": 1920,
+    "h": 1080,
+    "frames": 40,
+    "count": 193984,
+    "mae": 0,
+    "medianMs": 158.3,
+    "p95Ms": 202.6,
+    "gpuMs": 144.703,
+    "rasterMs": 106.955
+  },
+  {
+    "info": "WebGPU · shared · gen-9",
+    "w": 1920,
+    "h": 1080,
+    "frames": 40,
+    "count": 193984,
+    "mae": 4.822530864197531e-7,
+    "medianMs": 118.3,
+    "p95Ms": 172.2,
+    "gpuMs": 116.523,
+    "rasterMs": 88.605
+  },
+  {
+    "info": "WebGPU · micro · gen-9",
+    "w": 1920,
+    "h": 1080,
+    "frames": 40,
+    "count": 193984,
+    "mae": 4.822530864197531e-7,
+    "medianMs": 57.3,
+    "p95Ms": 137.5,
+    "gpuMs": 57.278,
+    "rasterMs": 29.36
+  },
+  {
+    "info": "WebGPU · PC Hybrid · gen-9",
+    "w": 1920,
+    "h": 1080,
+    "frames": 40,
+    "count": 193984,
+    "mae": 0.034294624485596704,
+    "medianMs": 25.4,
+    "p95Ms": 30.9,
+    "gpuMs": null,
+    "rasterMs": null,
+    "sorts": 39
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "micro",
+  "info": "WebGPU · micro · gen-9",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "median": 197.4,
+  "p95": 221.1,
+  "fps": 5.07,
+  "gpu": 188.94,
+  "raster": 109.12
+}

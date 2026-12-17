@@ -1,0 +1,13 @@
+{
+  "name": "PlayCanvas",
+  "info": "PlayCanvas",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "median": 77.3,
+  "p95": 106.4,
+  "fps": 12.26,
+  "gpu": null,
+  "raster": null
+}

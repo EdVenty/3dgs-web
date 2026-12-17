@@ -1,0 +1,16 @@
+{
+  "name": "lod16",
+  "info": "WebGPU · GPU Hybrid · gen-9",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "stride": 16,
+  "degree": 1,
+  "median": 15.5,
+  "p95": 27.4,
+  "fps": 55.51,
+  "gpu": null,
+  "raster": null,
+  "sorts": 44
+}

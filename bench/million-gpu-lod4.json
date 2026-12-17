@@ -1,0 +1,16 @@
+{
+  "name": "lod4",
+  "info": "WebGPU · GPU Hybrid · gen-9",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "stride": 4,
+  "degree": 1,
+  "median": 27.3,
+  "p95": 52.8,
+  "fps": 34.04,
+  "gpu": null,
+  "raster": null,
+  "sorts": 44
+}

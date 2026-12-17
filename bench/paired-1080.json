@@ -1,0 +1,749 @@
+{
+  "adapter": "WebGPU · perTile · gen-9",
+  "frames": 36,
+  "w": 1920,
+  "h": 1080,
+  "gaussians": 193984,
+  "summary": {
+    "perTile": {
+      "medianMs": 71.8,
+      "p95Ms": 79.1,
+      "medianCompute": 58.589184,
+      "medianRaster": 45.481984
+    },
+    "shared": {
+      "medianMs": 57,
+      "p95Ms": 69.4,
+      "medianCompute": 46.923776,
+      "medianRaster": 35.192832
+    },
+    "micro": {
+      "medianMs": 53.5,
+      "p95Ms": 62.1,
+      "medianCompute": 43.646976,
+      "medianRaster": 32.178176
+    }
+  },
+  "results": [
+    {
+      "perTile": {
+        "ms": 62.9,
+        "compute": 56.68864,
+        "raster": 45.940736,
+        "pairs": 314206
+      },
+      "shared": {
+        "ms": 60.9,
+        "compute": 48.49664,
+        "raster": 37.093376,
+        "pairs": 314206
+      },
+      "micro": {
+        "ms": 54.9,
+        "compute": 45.416448,
+        "raster": 33.161216,
+        "pairs": 314206
+      }
+    },
+    {
+      "micro": {
+        "ms": 54.9,
+        "compute": 43.384832,
+        "raster": 32.899072,
+        "pairs": 313666
+      },
+      "shared": {
+        "ms": 66.8,
+        "compute": 46.727168,
+        "raster": 25.23136,
+        "pairs": 313666
+      },
+      "perTile": {
+        "ms": 61.8,
+        "compute": 56.295424,
+        "raster": 45.350912,
+        "pairs": 313666
+      }
+    },
+    {
+      "shared": {
+        "ms": 66.7,
+        "compute": 56.754176,
+        "raster": 45.940736,
+        "pairs": 311369
+      },
+      "micro": {
+        "ms": 53.4,
+        "compute": 44.040192,
+        "raster": 33.030144,
+        "pairs": 311369
+      },
+      "perTile": {
+        "ms": 75.7,
+        "compute": 57.606144,
+        "raster": 45.21984,
+        "pairs": 311369
+      }
+    },
+    {
+      "perTile": {
+        "ms": 78,
+        "compute": 66.387968,
+        "raster": 45.678592,
+        "pairs": 311101
+      },
+      "micro": {
+        "ms": 53,
+        "compute": 44.761088,
+        "raster": 33.882112,
+        "pairs": 311101
+      },
+      "shared": {
+        "ms": 69.4,
+        "compute": 62.58688,
+        "raster": 49.47968,
+        "pairs": 311101
+      }
+    },
+    {
+      "micro": {
+        "ms": 53.7,
+        "compute": 47.906816,
+        "raster": 25.624576,
+        "pairs": 310309
+      },
+      "perTile": {
+        "ms": 79.1,
+        "compute": 71.43424,
+        "raster": 58.064896,
+        "pairs": 310309
+      },
+      "shared": {
+        "ms": 57.2,
+        "compute": 50.855936,
+        "raster": 38.01088,
+        "pairs": 310309
+      }
+    },
+    {
+      "shared": {
+        "ms": 54.7,
+        "compute": 47.906816,
+        "raster": 34.996224,
+        "pairs": 305973
+      },
+      "perTile": {
+        "ms": 71.8,
+        "compute": 61.472768,
+        "raster": 47.710208,
+        "pairs": 305973
+      },
+      "micro": {
+        "ms": 46.6,
+        "compute": 34.996224,
+        "raster": 22.806528,
+        "pairs": 305973
+      }
+    },
+    {
+      "perTile": {
+        "ms": 74.1,
+        "compute": 61.341696,
+        "raster": 47.18592,
+        "pairs": 305970
+      },
+      "shared": {
+        "ms": 54.8,
+        "compute": 48.103424,
+        "raster": 37.289984,
+        "pairs": 305970
+      },
+      "micro": {
+        "ms": 56.6,
+        "compute": 45.613056,
+        "raster": 24.24832,
+        "pairs": 305970
+      }
+    },
+    {
+      "micro": {
+        "ms": 52.4,
+        "compute": 44.498944,
+        "raster": 32.374784,
+        "pairs": 306710
+      },
+      "shared": {
+        "ms": 57.2,
+        "compute": 47.448064,
+        "raster": 34.996224,
+        "pairs": 306710
+      },
+      "perTile": {
+        "ms": 72.3,
+        "compute": 61.407232,
+        "raster": 47.316992,
+        "pairs": 306710
+      }
+    },
+    {
+      "shared": {
+        "ms": 51,
+        "compute": 37.945344,
+        "raster": 25.427968,
+        "pairs": 308172
+      },
+      "micro": {
+        "ms": 48.3,
+        "compute": 36.765696,
+        "raster": 24.051712,
+        "pairs": 308172
+      },
+      "perTile": {
+        "ms": 72.3,
+        "compute": 59.96544,
+        "raster": 45.416448,
+        "pairs": 308172
+      }
+    },
+    {
+      "perTile": {
+        "ms": 76.5,
+        "compute": 67.1744,
+        "raster": 56.492032,
+        "pairs": 305863
+      },
+      "micro": {
+        "ms": 54.5,
+        "compute": 46.399488,
+        "raster": 26.673152,
+        "pairs": 305863
+      },
+      "shared": {
+        "ms": 49.8,
+        "compute": 39.780352,
+        "raster": 26.86976,
+        "pairs": 305863
+      }
+    },
+    {
+      "micro": {
+        "ms": 56.6,
+        "compute": 46.20288,
+        "raster": 33.685504,
+        "pairs": 307130
+      },
+      "perTile": {
+        "ms": 65.5,
+        "compute": 54.853632,
+        "raster": 44.56448,
+        "pairs": 307130
+      },
+      "shared": {
+        "ms": 60.2,
+        "compute": 40.108032,
+        "raster": 29.4912,
+        "pairs": 307130
+      }
+    },
+    {
+      "shared": {
+        "ms": 56.8,
+        "compute": 47.316992,
+        "raster": 35.192832,
+        "pairs": 306028
+      },
+      "perTile": {
+        "ms": 79.1,
+        "compute": 59.703296,
+        "raster": 45.613056,
+        "pairs": 306028
+      },
+      "micro": {
+        "ms": 52.8,
+        "compute": 44.498944,
+        "raster": 33.75104,
+        "pairs": 306028
+      }
+    },
+    {
+      "perTile": {
+        "ms": 72.8,
+        "compute": 59.63776,
+        "raster": 44.957696,
+        "pairs": 304936
+      },
+      "shared": {
+        "ms": 52.8,
+        "compute": 39.64928,
+        "raster": 27.262976,
+        "pairs": 304936
+      },
+      "micro": {
+        "ms": 57.5,
+        "compute": 45.744128,
+        "raster": 33.554432,
+        "pairs": 304936
+      }
+    },
+    {
+      "micro": {
+        "ms": 54,
+        "compute": 42.205184,
+        "raster": 31.916032,
+        "pairs": 308209
+      },
+      "shared": {
+        "ms": 66.4,
+        "compute": 49.020928,
+        "raster": 27.918336,
+        "pairs": 308209
+      },
+      "perTile": {
+        "ms": 70.3,
+        "compute": 58.65472,
+        "raster": 48.16896,
+        "pairs": 308209
+      }
+    },
+    {
+      "shared": {
+        "ms": 59.9,
+        "compute": 46.923776,
+        "raster": 34.209792,
+        "pairs": 305624
+      },
+      "micro": {
+        "ms": 51,
+        "compute": 42.205184,
+        "raster": 31.916032,
+        "pairs": 305624
+      },
+      "perTile": {
+        "ms": 74.8,
+        "compute": 56.557568,
+        "raster": 44.2368,
+        "pairs": 305624
+      }
+    },
+    {
+      "perTile": {
+        "ms": 63.8,
+        "compute": 54.263808,
+        "raster": 43.778048,
+        "pairs": 306406
+      },
+      "micro": {
+        "ms": 48.7,
+        "compute": 41.94304,
+        "raster": 31.522816,
+        "pairs": 306406
+      },
+      "shared": {
+        "ms": 65.6,
+        "compute": 51.11808,
+        "raster": 38.273024,
+        "pairs": 306406
+      }
+    },
+    {
+      "micro": {
+        "ms": 47.8,
+        "compute": 35.782656,
+        "raster": 22.413312,
+        "pairs": 306674
+      },
+      "perTile": {
+        "ms": 74,
+        "compute": 56.229888,
+        "raster": 44.040192,
+        "pairs": 306674
+      },
+      "shared": {
+        "ms": 56.9,
+        "compute": 47.251456,
+        "raster": 36.765696,
+        "pairs": 306674
+      }
+    },
+    {
+      "shared": {
+        "ms": 57.8,
+        "compute": 46.727168,
+        "raster": 34.799616,
+        "pairs": 303372
+      },
+      "perTile": {
+        "ms": 63.4,
+        "compute": 54.0672,
+        "raster": 43.712512,
+        "pairs": 303372
+      },
+      "micro": {
+        "ms": 56.2,
+        "compute": 43.646976,
+        "raster": 31.391744,
+        "pairs": 303372
+      }
+    },
+    {
+      "perTile": {
+        "ms": 61.6,
+        "compute": 54.72256,
+        "raster": 44.302336,
+        "pairs": 306632
+      },
+      "shared": {
+        "ms": 49.8,
+        "compute": 37.224448,
+        "raster": 24.772608,
+        "pairs": 306632
+      },
+      "micro": {
+        "ms": 62.1,
+        "compute": 49.217536,
+        "raster": 34.209792,
+        "pairs": 306632
+      }
+    },
+    {
+      "micro": {
+        "ms": 49.4,
+        "compute": 43.188224,
+        "raster": 32.243712,
+        "pairs": 305895
+      },
+      "shared": {
+        "ms": 56.4,
+        "compute": 45.744128,
+        "raster": 35.127296,
+        "pairs": 305895
+      },
+      "perTile": {
+        "ms": 69.1,
+        "compute": 56.492032,
+        "raster": 43.58144,
+        "pairs": 305895
+      }
+    },
+    {
+      "shared": {
+        "ms": 64.5,
+        "compute": 55.312384,
+        "raster": 44.89216,
+        "pairs": 302954
+      },
+      "micro": {
+        "ms": 53.5,
+        "compute": 43.122688,
+        "raster": 32.243712,
+        "pairs": 302954
+      },
+      "perTile": {
+        "ms": 64.8,
+        "compute": 55.05024,
+        "raster": 44.302336,
+        "pairs": 302954
+      }
+    },
+    {
+      "perTile": {
+        "ms": 66.5,
+        "compute": 56.557568,
+        "raster": 44.171264,
+        "pairs": 307461
+      },
+      "micro": {
+        "ms": 62.3,
+        "compute": 51.77344,
+        "raster": 41.353216,
+        "pairs": 307461
+      },
+      "shared": {
+        "ms": 54.6,
+        "compute": 45.285376,
+        "raster": 34.799616,
+        "pairs": 307461
+      }
+    },
+    {
+      "micro": {
+        "ms": 50.3,
+        "compute": 42.401792,
+        "raster": 31.719424,
+        "pairs": 307261
+      },
+      "perTile": {
+        "ms": 74.8,
+        "compute": 68.354048,
+        "raster": 47.054848,
+        "pairs": 307261
+      },
+      "shared": {
+        "ms": 57.7,
+        "compute": 45.678592,
+        "raster": 35.192832,
+        "pairs": 307261
+      }
+    },
+    {
+      "shared": {
+        "ms": 47,
+        "compute": 37.093376,
+        "raster": 24.969216,
+        "pairs": 306078
+      },
+      "perTile": {
+        "ms": 69.3,
+        "compute": 57.01632,
+        "raster": 44.2368,
+        "pairs": 306078
+      },
+      "micro": {
+        "ms": 60.5,
+        "compute": 51.314688,
+        "raster": 40.894464,
+        "pairs": 306078
+      }
+    },
+    {
+      "perTile": {
+        "ms": 64.4,
+        "compute": 55.05024,
+        "raster": 44.498944,
+        "pairs": 306901
+      },
+      "shared": {
+        "ms": 55.1,
+        "compute": 45.285376,
+        "raster": 34.930688,
+        "pairs": 306901
+      },
+      "micro": {
+        "ms": 58.7,
+        "compute": 44.302336,
+        "raster": 31.850496,
+        "pairs": 306901
+      }
+    },
+    {
+      "micro": {
+        "ms": 51.8,
+        "compute": 42.27072,
+        "raster": 31.850496,
+        "pairs": 310486
+      },
+      "shared": {
+        "ms": 55.4,
+        "compute": 46.20288,
+        "raster": 35.192832,
+        "pairs": 310486
+      },
+      "perTile": {
+        "ms": 70.1,
+        "compute": 56.950784,
+        "raster": 44.630016,
+        "pairs": 310486
+      }
+    },
+    {
+      "shared": {
+        "ms": 63.4,
+        "compute": 54.72256,
+        "raster": 44.105728,
+        "pairs": 309037
+      },
+      "micro": {
+        "ms": 53.4,
+        "compute": 42.5984,
+        "raster": 31.981568,
+        "pairs": 309037
+      },
+      "perTile": {
+        "ms": 66.4,
+        "compute": 56.36096,
+        "raster": 45.350912,
+        "pairs": 309037
+      }
+    },
+    {
+      "perTile": {
+        "ms": 69.6,
+        "compute": 58.589184,
+        "raster": 45.21984,
+        "pairs": 310364
+      },
+      "micro": {
+        "ms": 51.6,
+        "compute": 42.401792,
+        "raster": 31.850496,
+        "pairs": 310364
+      },
+      "shared": {
+        "ms": 50.4,
+        "compute": 40.108032,
+        "raster": 27.52512,
+        "pairs": 310364
+      }
+    },
+    {
+      "micro": {
+        "ms": 55.8,
+        "compute": 45.21984,
+        "raster": 32.178176,
+        "pairs": 312636
+      },
+      "perTile": {
+        "ms": 75.3,
+        "compute": 65.732608,
+        "raster": 55.37792,
+        "pairs": 312636
+      },
+      "shared": {
+        "ms": 54.8,
+        "compute": 45.678592,
+        "raster": 35.192832,
+        "pairs": 312636
+      }
+    },
+    {
+      "shared": {
+        "ms": 55.1,
+        "compute": 45.416448,
+        "raster": 35.127296,
+        "pairs": 310134
+      },
+      "perTile": {
+        "ms": 72.4,
+        "compute": 57.737216,
+        "raster": 45.481984,
+        "pairs": 310134
+      },
+      "micro": {
+        "ms": 52.7,
+        "compute": 43.122688,
+        "raster": 32.374784,
+        "pairs": 310134
+      }
+    },
+    {
+      "perTile": {
+        "ms": 69,
+        "compute": 58.458112,
+        "raster": 45.809664,
+        "pairs": 311006
+      },
+      "shared": {
+        "ms": 57.6,
+        "compute": 46.333952,
+        "raster": 35.71712,
+        "pairs": 311006
+      },
+      "micro": {
+        "ms": 60.5,
+        "compute": 47.382528,
+        "raster": 34.144256,
+        "pairs": 311006
+      }
+    },
+    {
+      "micro": {
+        "ms": 51.5,
+        "compute": 43.25376,
+        "raster": 32.768,
+        "pairs": 312961
+      },
+      "shared": {
+        "ms": 55.1,
+        "compute": 47.972352,
+        "raster": 37.421056,
+        "pairs": 312961
+      },
+      "perTile": {
+        "ms": 74,
+        "compute": 61.145088,
+        "raster": 48.693248,
+        "pairs": 312961
+      }
+    },
+    {
+      "shared": {
+        "ms": 57.6,
+        "compute": 46.85824,
+        "raster": 36.306944,
+        "pairs": 312609
+      },
+      "micro": {
+        "ms": 49.3,
+        "compute": 37.617664,
+        "raster": 24.24832,
+        "pairs": 312609
+      },
+      "perTile": {
+        "ms": 86.6,
+        "compute": 75.69408,
+        "raster": 60.817408,
+        "pairs": 312609
+      }
+    },
+    {
+      "perTile": {
+        "ms": 67.5,
+        "compute": 61.210624,
+        "raster": 49.283072,
+        "pairs": 313136
+      },
+      "micro": {
+        "ms": 61.6,
+        "compute": 51.052544,
+        "raster": 36.306944,
+        "pairs": 313136
+      },
+      "shared": {
+        "ms": 56.3,
+        "compute": 50.921472,
+        "raster": 39.583744,
+        "pairs": 313136
+      }
+    },
+    {
+      "micro": {
+        "ms": 50,
+        "compute": 38.076416,
+        "raster": 25.296896,
+        "pairs": 314635
+      },
+      "perTile": {
+        "ms": 74.5,
+        "compute": 61.079552,
+        "raster": 49.80736,
+        "pairs": 314635
+      },
+      "shared": {
+        "ms": 70.6,
+        "compute": 50.331648,
+        "raster": 36.438016,
+        "pairs": 314635
+      }
+    },
+    {
+      "shared": {
+        "ms": 57,
+        "compute": 48.103424,
+        "raster": 37.6832,
+        "pairs": 311668
+      },
+      "perTile": {
+        "ms": 71.7,
+        "compute": 61.079552,
+        "raster": 48.562176,
+        "pairs": 311668
+      },
+      "micro": {
+        "ms": 56.3,
+        "compute": 37.421056,
+        "raster": 25.034752,
+        "pairs": 311668
+      }
+    }
+  ]
+}

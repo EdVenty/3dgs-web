@@ -1,0 +1,14 @@
+{
+  "name": "hybrid",
+  "info": "WebGPU · PC Hybrid · gen-9",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "median": 120.2,
+  "p95": 133.6,
+  "fps": 8.37,
+  "gpu": null,
+  "raster": null,
+  "sorts": 36
+}

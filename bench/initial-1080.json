@@ -1,0 +1,52 @@
+[
+  {
+    "engine": "WebGPU · gen-9",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 1920,
+    "height": 1080,
+    "stereo": false,
+    "fps": 11.67,
+    "median": 83.30000000000291,
+    "p95": 100,
+    "degree": 3,
+    "alpha": 0.00392156862745098,
+    "minRadius": 0,
+    "dropBits": 0,
+    "half": false,
+    "profile": "desktop"
+  },
+  {
+    "engine": "WebGL 2 · DC",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 1920,
+    "height": 1080,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999709,
+    "p95": 16.799999999999272
+  },
+  {
+    "engine": "PlayCanvas",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 1920,
+    "height": 1080,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999709,
+    "p95": 17
+  },
+  {
+    "engine": "GaussianSplats3D",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 1920,
+    "height": 1080,
+    "stereo": false,
+    "fps": 53.35,
+    "median": 16.69999999999709,
+    "p95": 33.10000000000218
+  }
+]

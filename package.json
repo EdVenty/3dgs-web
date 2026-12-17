@@ -1,0 +1,38 @@
+{
+  "name": "tone-higs",
+  "version": "0.4.0",
+  "description": "",
+  "main": "./lib/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --base ./ && tsc --noEmit false --declaration --outDir lib --rootDir src -p tsconfig.lib.json",
+    "test": "node bench/check.mjs",
+    "prebuild": "node bench/shaders.mjs",
+    "pretest": "node bench/shaders.mjs",
+    "predev": "node bench/shaders.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@mkkellogg/gaussian-splats-3d": "^0.4.7",
+    "@playcanvas/supersplat-viewer": "^1.44.0",
+    "@sparkjsdev/spark": "^2.4.0",
+    "@types/three": "^0.187.0",
+    "@webgpu/types": "^0.1.74",
+    "gsplat": "^1.2.9",
+    "playcanvas": "^2.25.0",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "wabt": "^1.0.39"
+  },
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib",
+    "PLAYCANVAS-LICENSE"
+  ]
+}

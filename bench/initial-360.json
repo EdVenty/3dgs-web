@@ -1,0 +1,85 @@
+[
+  {
+    "engine": "WebGPU · gen-9",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 13.82,
+    "median": 66.70000000000073,
+    "p95": 83.40000000000146,
+    "degree": 3,
+    "alpha": 0.00392156862745098,
+    "minRadius": 0,
+    "dropBits": 0,
+    "half": false,
+    "profile": "desktop"
+  },
+  {
+    "engine": "WebGL 2 · DC",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999891,
+    "p95": 16.799999999999272
+  },
+  {
+    "engine": "PlayCanvas",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999709,
+    "p95": 16.80000000000291
+  },
+  {
+    "engine": "Spark",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999891,
+    "p95": 16.80000000000109
+  },
+  {
+    "engine": "GaussianSplats3D",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999891,
+    "p95": 16.80000000000109
+  },
+  {
+    "engine": "gsplat.js",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 60.02,
+    "median": 16.69999999999709,
+    "p95": 17
+  },
+  {
+    "engine": "SuperSplat",
+    "scene": "Seashell.ply",
+    "count": 193984,
+    "width": 640,
+    "height": 360,
+    "stereo": false,
+    "fps": 54.56,
+    "median": 16.69999999999891,
+    "p95": 17.700000000000728
+  }
+]

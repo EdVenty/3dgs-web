@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <!-- Side-by-side rendering uses no headset. Disable XR probes in this standalone page only. -->
+    <script>
+      if (
+        Object.getOwnPropertyDescriptor(Navigator.prototype, "xr")?.configurable
+      )
+        Reflect.deleteProperty(Navigator.prototype, "xr");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tone · HiGS Lab</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <b><i>◈</i> TONE <span>/ HiGS LAB</span></b
+      ><small id="api">Инициализация…</small
+      ><label class="btn"
+        >Открыть PLY<input hidden id="file" type="file" accept=".ply"
+      /></label>
+    </header>
+    <main>
+      <section>
+        <div id="view"></div>
+        <div class="top">
+          <small>01 &nbsp; / &nbsp; СЦЕНА</small>
+          <h2 id="title">Seashell</h2>
+          <span id="amount"></span>
+        </div>
+        <div class="bottom">
+          <button id="rotate">▶ Орбита</button>
+          <button id="reset">Сброс</button> <span id="res"></span>
+        </div>
+        <div id="message">Загрузка PLY…</div>
+      </section>
+      <aside>
+        <div class="metrics">
+          <div><small>FPS</small><strong id="fps">—</strong></div>
+          <div><small>КАДР · МС</small><strong id="ms">—</strong></div>
+          <div><small>ПАРЫ</small><strong id="pairs">—</strong></div>
+        </div>
+        <h3>Рендеринг</h3>
+        <label
+          >Движок<select id="engine">
+            <option value="auto">Tone · Auto</option>
+            <option value="WebGPU">HiGS · общий пакет</option>
+            <option value="micro">HiGS · общий 4×4</option>
+            <option value="perTile">HiGS · по тайлам</option>
+            <option value="hybrid">Hybrid · GPU sort</option>
+            <option>WebGL2</option>
+            <option>PlayCanvas</option>
+            <option>Spark</option>
+            <option>GaussianSplats3D</option>
+            <option>gsplat.js</option>
+            <option>SuperSplat</option>
+          </select></label
+        >
+        <label
+          >Разрешение<select id="size">
+            <option value="0">По окну</option>
+            <option>360</option>
+            <option>720</option>
+            <option>1080</option>
+            <option>1440</option>
+            <option>2160</option>
+          </select></label
+        >
+        <label>Стерео · SBS<input id="stereo" type="checkbox" /></label>
+        <fieldset id="gpu">
+          <label
+            >Профиль<select id="profile">
+              <option value="desktop">Desktop</option>
+              <option value="mobile">Mobile</option>
+              <option value="reference">Последовательный</option>
+            </select></label
+          >
+          <label
+            >Степень SH<select id="sh">
+              <option>3</option>
+              <option>2</option>
+              <option>1</option>
+              <option>0</option>
+            </select></label
+          >
+          <label>Цвет FP16<input id="half" type="checkbox" /></label>
+          <label
+            >Биты отсечения Z<input
+              id="bits"
+              type="number"
+              min="0"
+              max="20"
+              value="0"
+          /></label>
+          <label
+            >Мин. радиус, px<input
+              id="lod"
+              type="number"
+              min="0"
+              max="50"
+              step=".1"
+              value="0"
+          /></label>
+          <label
+            >Мин. α × 255<input
+              id="alpha"
+              type="number"
+              min="1"
+              max="64"
+              value="1"
+          /></label>
+          <label
+            >Автомасштаб · 60 FPS<input id="adaptive" type="checkbox"
+          /></label>
+          <label id="sampling"
+            >Hybrid · доля сцены<select id="stride">
+              <option value="1">100%</option>
+              <option value="2">50%</option>
+              <option value="4">25%</option>
+              <option value="8">12,5%</option>
+              <option value="16">6,25%</option>
+            </select></label
+          >
+          <label id="compensation"
+            >Компенсация размера<input id="compensate" type="checkbox" checked
+          /></label>
+          <button id="tune">Подобрать профиль GPU</button>
+        </fieldset>
+        <h3>Тест орбиты</h3>
+        <label
+          >Копий сцены<select id="copies">
+            <option>1</option>
+            <option>6</option>
+            <option>12</option>
+          </select></label
+        >
+        <button id="run">Запустить тест</button>
+        <p id="result">20 кадров прогрева и 120 кадров замера</p>
+        <button id="json">JSON ↓</button> <button id="csv">CSV ↓</button>
+      </aside>
+    </main>
+    <script type="module" src="/demo.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "gl",
+  "info": "WebGL 2 · DC",
+  "count": 1000000,
+  "width": 1920,
+  "height": 1080,
+  "frames": 36,
+  "median": 36.2,
+  "p95": 61.5,
+  "fps": 27.3,
+  "gpu": null,
+  "raster": null
+}
